@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.MagicFolder" parent="Theme.Material3.DayNight.NoActionBar">
@@ -7,3 +8,10 @@
 
     <style name="Theme.MagicFolder" parent="Base.Theme.MagicFolder" />
 </resources>
+=======
+<resources>
+    <style name="Theme.MagicFolder" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)

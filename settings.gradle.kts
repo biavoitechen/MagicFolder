@@ -1,5 +1,6 @@
 pluginManagement {
     repositories {
+<<<<<<< HEAD
         google {
             content {
                 includeGroupByRegex("com\\.android.*")
@@ -7,6 +8,9 @@ pluginManagement {
                 includeGroupByRegex("androidx.*")
             }
         }
+=======
+        google()
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)
         mavenCentral()
         gradlePluginPortal()
     }
@@ -18,7 +22,12 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
+<<<<<<< HEAD
 
 rootProject.name = "MagicFolder"
 include(":app")
  
+=======
+rootProject.name = "MagicFolder"
+include(":app")
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)

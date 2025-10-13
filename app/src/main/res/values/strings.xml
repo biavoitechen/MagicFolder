@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">MagicFolder</string>
+<<<<<<< HEAD
 </resources>
+=======
+</resources>
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)

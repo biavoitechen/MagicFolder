@@ -1,0 +1,67 @@
+com.raphael.magicfolder.app-jetified-emoji2-1.3.0-0 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\06d159b89d394ecc74e99daf47528e4f\transformed\jetified-emoji2-1.3.0\res
+com.raphael.magicfolder.app-appcompat-1.6.1-1 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\106a715e41927aba385b36dee79b1f2e\transformed\appcompat-1.6.1\res
+com.raphael.magicfolder.app-jetified-lifecycle-runtime-release-2 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\14a88236f29dee846537c202ba1e6ade\transformed\jetified-lifecycle-runtime-release\res
+com.raphael.magicfolder.app-navigation-common-ktx-2.7.7-3 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\15e8ae13f1b6d65b0d65f285c65c642b\transformed\navigation-common-ktx-2.7.7\res
+com.raphael.magicfolder.app-navigation-common-2.7.7-4 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\18b16856a98aecaee1c5c4814c287668\transformed\navigation-common-2.7.7\res
+com.raphael.magicfolder.app-core-runtime-2.2.0-5 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\1adb339ca85f39a30826b9212b605b72\transformed\core-runtime-2.2.0\res
+com.raphael.magicfolder.app-transition-1.5.0-6 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\1d060f77352b23c687c65fd369ebaac7\transformed\transition-1.5.0\res
+com.raphael.magicfolder.app-jetified-lifecycle-viewmodel-savedstate-2.8.4-7 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\21449c628aa8034a45cc7f642d012589\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.4\res
+com.raphael.magicfolder.app-jetified-navigation-compose-2.7.7-8 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\23098b8a74798c4f164b0f1d20c98012\transformed\jetified-navigation-compose-2.7.7\res
+com.raphael.magicfolder.app-jetified-ui-graphics-release-9 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\29fa65eec5aca57d6ae44370142235bf\transformed\jetified-ui-graphics-release\res
+com.raphael.magicfolder.app-navigation-runtime-2.7.7-10 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\2a675bc3a9d1b8e597b1e796f2155e2b\transformed\navigation-runtime-2.7.7\res
+com.raphael.magicfolder.app-jetified-customview-poolingcontainer-1.0.0-11 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\2c72219874c01dcd421467c3c3045ead\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.raphael.magicfolder.app-jetified-lifecycle-runtime-ktx-release-12 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\30a56dcaecb5ef5e9fcfe073d8e0c5d4\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.raphael.magicfolder.app-jetified-lifecycle-viewmodel-ktx-2.8.4-13 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\3808f53a0b772d5685e20e1f5e0ea417\transformed\jetified-lifecycle-viewmodel-ktx-2.8.4\res
+com.raphael.magicfolder.app-fragment-1.3.6-14 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\3d486adad4b98af1b971d18448d300ee\transformed\fragment-1.3.6\res
+com.raphael.magicfolder.app-jetified-savedstate-1.2.1-15 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\440c96ff6f16e7cf9fe43b483a78bcec\transformed\jetified-savedstate-1.2.1\res
+com.raphael.magicfolder.app-jetified-ui-test-manifest-1.6.8-16 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\489665377be5f32cc623cc0a3b74b8e0\transformed\jetified-ui-test-manifest-1.6.8\res
+com.raphael.magicfolder.app-jetified-runtime-saveable-release-17 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\4ae1cfe1aabe270007aaea74d03e5abf\transformed\jetified-runtime-saveable-release\res
+com.raphael.magicfolder.app-constraintlayout-2.0.1-18 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\4d8e175fcd0f742d5bc5f7c2956041c4\transformed\constraintlayout-2.0.1\res
+com.raphael.magicfolder.app-jetified-startup-runtime-1.1.1-19 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\4dd4f83adb23383de7a5b3fb07e7e0f1\transformed\jetified-startup-runtime-1.1.1\res
+com.raphael.magicfolder.app-jetified-activity-compose-1.9.2-20 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\4e344fe23ef290b95a7fd0a5fa33a55a\transformed\jetified-activity-compose-1.9.2\res
+com.raphael.magicfolder.app-jetified-lifecycle-viewmodel-release-21 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\5147fff8224f345b8a6cf8e548b8346e\transformed\jetified-lifecycle-viewmodel-release\res
+com.raphael.magicfolder.app-jetified-emoji2-views-helper-1.3.0-22 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\517d3d04cea5ea6d308dd05ae1845450\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.raphael.magicfolder.app-jetified-savedstate-ktx-1.2.1-23 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\5a2b3db53f352b4d34b27be6badeb41d\transformed\jetified-savedstate-ktx-1.2.1\res
+com.raphael.magicfolder.app-material-1.12.0-24 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\5d48d51cb92882904cea7e99c220b30c\transformed\material-1.12.0\res
+com.raphael.magicfolder.app-drawerlayout-1.1.1-25 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\5e7863eca7412f34cd5f82cc0a745801\transformed\drawerlayout-1.1.1\res
+com.raphael.magicfolder.app-jetified-lifecycle-viewmodel-compose-release-26 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\71f2a5b72b3d27531ce2722294bccba4\transformed\jetified-lifecycle-viewmodel-compose-release\res
+com.raphael.magicfolder.app-coordinatorlayout-1.1.0-27 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\75f7c5137fca4e0326eb6d548721b463\transformed\coordinatorlayout-1.1.0\res
+com.raphael.magicfolder.app-jetified-ui-unit-release-28 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\78abda062a255382c4aed718fbba0598\transformed\jetified-ui-unit-release\res
+com.raphael.magicfolder.app-lifecycle-livedata-2.8.4-29 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\7ca669b9e3b2799db02368907b3a6acf\transformed\lifecycle-livedata-2.8.4\res
+com.raphael.magicfolder.app-cardview-1.0.0-30 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\822d291706893fe5fb9f6e6b75d63d24\transformed\cardview-1.0.0\res
+com.raphael.magicfolder.app-jetified-appcompat-resources-1.6.1-31 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\88377d33c2e1d7328e0e292a312a23a3\transformed\jetified-appcompat-resources-1.6.1\res
+com.raphael.magicfolder.app-jetified-activity-ktx-1.9.2-32 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\8cb5781c90494ac71019c2470b2f47fa\transformed\jetified-activity-ktx-1.9.2\res
+com.raphael.magicfolder.app-jetified-animation-core-release-33 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\8db308d1fb1b29cd1deea52c0f174366\transformed\jetified-animation-core-release\res
+com.raphael.magicfolder.app-core-1.13.0-34 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\91caf6a9115223d022ded19c503ecdb9\transformed\core-1.13.0\res
+com.raphael.magicfolder.app-jetified-core-ktx-1.13.0-35 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\96b6e6aae3c1519d85c53f1ae1cb38bf\transformed\jetified-core-ktx-1.13.0\res
+com.raphael.magicfolder.app-recyclerview-1.1.0-36 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\9c7ed4ec973140e7061e8e2b99cb1bbf\transformed\recyclerview-1.1.0\res
+com.raphael.magicfolder.app-jetified-foundation-release-37 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\9eb30868d691c6b805ca06310e951ed4\transformed\jetified-foundation-release\res
+com.raphael.magicfolder.app-jetified-ui-tooling-preview-release-38 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\aa71e67d1a1f53c4d6b3b72b787ff06d\transformed\jetified-ui-tooling-preview-release\res
+com.raphael.magicfolder.app-jetified-material-release-39 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\ae1cf6b091ea11124283b235ba6c4698\transformed\jetified-material-release\res
+com.raphael.magicfolder.app-jetified-ui-tooling-release-40 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\b7460ed28ce666f71a79f9539dc66714\transformed\jetified-ui-tooling-release\res
+com.raphael.magicfolder.app-jetified-profileinstaller-1.3.1-41 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\b813c94f3e9cb933d274abc35638409b\transformed\jetified-profileinstaller-1.3.1\res
+com.raphael.magicfolder.app-jetified-runtime-release-42 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\b8880a3df6551d247ba07990030f1217\transformed\jetified-runtime-release\res
+com.raphael.magicfolder.app-lifecycle-livedata-core-2.8.4-43 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\c64c7bc432c314a7da66db4680fd2afc\transformed\lifecycle-livedata-core-2.8.4\res
+com.raphael.magicfolder.app-jetified-lifecycle-process-2.8.4-44 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\c96b1655a16b340617630ab8afaab042\transformed\jetified-lifecycle-process-2.8.4\res
+com.raphael.magicfolder.app-jetified-animation-release-45 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\c96d44d3b159fcd03a7922593a387de1\transformed\jetified-animation-release\res
+com.raphael.magicfolder.app-jetified-annotation-experimental-1.4.0-46 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\d552d4a5f3a224852b3de25275676973\transformed\jetified-annotation-experimental-1.4.0\res
+com.raphael.magicfolder.app-jetified-material-icons-core-release-47 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\dd01741d78f432d6cc93c249d7a198c1\transformed\jetified-material-icons-core-release\res
+com.raphael.magicfolder.app-navigation-runtime-ktx-2.7.7-48 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\e00a3a366271b613ff939589a8da01a3\transformed\navigation-runtime-ktx-2.7.7\res
+com.raphael.magicfolder.app-jetified-viewpager2-1.0.0-49 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\e095221996713b24bad80b044288a054\transformed\jetified-viewpager2-1.0.0\res
+com.raphael.magicfolder.app-jetified-ui-text-release-50 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\e41ce0b7825e18702f01fa01e13f2555\transformed\jetified-ui-text-release\res
+com.raphael.magicfolder.app-jetified-ui-geometry-release-51 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\e990358eec75f3d83d5aad4acf0065a3\transformed\jetified-ui-geometry-release\res
+com.raphael.magicfolder.app-jetified-material-ripple-release-52 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\ebc1891223c4e9e085fb08b60cb38912\transformed\jetified-material-ripple-release\res
+com.raphael.magicfolder.app-jetified-lifecycle-livedata-core-ktx-2.8.4-53 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\ecda0cf2bfcf8c7b278ca8aceccc1937\transformed\jetified-lifecycle-livedata-core-ktx-2.8.4\res
+com.raphael.magicfolder.app-jetified-ui-util-release-54 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\eed7d425c07d39dc98a220ca872b97cf\transformed\jetified-ui-util-release\res
+com.raphael.magicfolder.app-jetified-ui-release-55 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\f34e4a83833fca888d3e304fa6f7d736\transformed\jetified-ui-release\res
+com.raphael.magicfolder.app-jetified-ui-tooling-data-release-56 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\f9242da6a8ffb9894dcd27170e1f848a\transformed\jetified-ui-tooling-data-release\res
+com.raphael.magicfolder.app-jetified-foundation-layout-release-57 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\f94c0ea186512bf3b515e20d03061aa8\transformed\jetified-foundation-layout-release\res
+com.raphael.magicfolder.app-jetified-material3-release-58 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\f9bbf36c41df78ef8a5e4e1631a5773b\transformed\jetified-material3-release\res
+com.raphael.magicfolder.app-jetified-activity-1.9.2-59 C:\Users\user\.gradle\caches\9.0-milestone-1\transforms\f9bf8c1e56b4837b3d6b7809c559c210\transformed\jetified-activity-1.9.2\res
+com.raphael.magicfolder.app-pngs-60 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\build\generated\res\pngs\debug
+com.raphael.magicfolder.app-resValues-61 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\build\generated\res\resValues\debug
+com.raphael.magicfolder.app-packageDebugResources-62 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.raphael.magicfolder.app-packageDebugResources-63 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.raphael.magicfolder.app-debug-64 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.raphael.magicfolder.app-debug-65 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\src\debug\res
+com.raphael.magicfolder.app-main-66 C:\Users\user\Downloads\MagicFolder_CRUD_Firebase_REST (2)\app\src\main\res

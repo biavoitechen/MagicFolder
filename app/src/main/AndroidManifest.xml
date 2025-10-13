@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<<<<<<< HEAD
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
@@ -11,11 +12,25 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MagicFolder">
+=======
+    package="com.raphael.magicfolder">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="MagicFolder"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MagicFolder">
+
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+<<<<<<< HEAD
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
@@ -28,6 +43,12 @@
         <activity android:name=".ListActivity" android:exported="true" android:screenOrientation="portrait" />
     
         <activity android:name=".DetailActivity" android:exported="true" android:screenOrientation="portrait" />
+=======
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+>>>>>>> b279252 (Versão estável do MagicFolder - CRUD funcional com Compose)
     </application>
 
 </manifest>
